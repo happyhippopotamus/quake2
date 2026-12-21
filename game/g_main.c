@@ -442,7 +442,7 @@ int countAliveEnemies(void) {
 
 char* pickEnemyType(int wave, int slot) {
 
-	// picks enemies based off the wave, the biggee the number, the harder the wave (like cybergrind!!!)
+	// picks enemies based off the wave, the bigger the number, the harder the wave (like cybergrind!!!)
 
 	// how many variable determines which enemy to spawn
 
