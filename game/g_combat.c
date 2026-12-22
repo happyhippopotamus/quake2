@@ -388,7 +388,7 @@ void T_Damage (edict_t *targ, edict_t *inflictor, edict_t *attacker, vec3_t dir,
 	
 	if (targ != NULL) {
 		if (targ->client != NULL) {
-			// "Is parry active?" uhhhhhhhhhhhhh
+			// "Is parry active?" uhhhhhhhhhhh
 			if (targ->client->parryActiveEndTime > level.time) {
 				if (attacker != NULL) {
 					if (attacker != targ) {
